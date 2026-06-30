@@ -47,7 +47,6 @@ All tekst på disse sidene kan lastes ned fra
 [GitHub](https://github.com/metno/in2000/) og er lisensiert under Norsk lisens
 for offentlige data (NLOD) og Creative Commons 4.0 BY International, se [Frie
 meteorologiske data](https://www.met.no/frie-meteorologiske-data/lisensiering-og-kreditering).
-Det samme gjelder illustrasjoner dersom ikke annet er angitt.
 
 Innholdet er generert vha [Jekyll](https://jekyllrb.com/) og [Just the
 Docs](https://github.com/just-the-docs/just-the-docs).
