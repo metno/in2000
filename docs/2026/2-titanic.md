@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Case 2. Redd Titanic!
-parent: Årets caser
-#grand_parent: Tidligere års caser
+parent: 2026
+grand_parent: Tidligere års caser
 date: 2026-01-30
 author: Geir Aalberg
 ---

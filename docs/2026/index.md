@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Årets caser
+title: 2026
 date: 2026-01-30
+parent: Tidligere års caser
 has_children: true
 has_toc: false
-nav_order: 3
+#nav_order: 3
 ---
 
 ## Kursoversikt

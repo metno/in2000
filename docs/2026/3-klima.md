@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Case 3. Naturhendelser
-parent: Årets caser
-#grand_parent: Tidligere års caser
+parent: 2026
+grand_parent: Tidligere års caser
 date: 2026-02-19
 author: Geir Aalberg
 ---

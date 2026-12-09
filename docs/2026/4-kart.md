@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Case 4. Kart til allmenheten
-parent: Årets caser
-#grand_parent: Tidligere års caser
+parent: 2026
+grand_parent: Tidligere års caser
 date: 2026-02-18
 author: Geir Aalberg
 ---

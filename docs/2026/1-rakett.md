@@ -1,9 +1,8 @@
 ---
 layout: page
 title: Case 1. Rakettoppskytning
-parent: Årets caser
-#parent: 2026
-#grand_parent: Tidligere års caser
+parent: 2026
+grand_parent: Tidligere års caser
 date: 2025-01-26
 author: Geir Aalberg
 ---

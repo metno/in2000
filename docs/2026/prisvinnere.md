@@ -1,9 +1,8 @@
 ---
 layout: page
 title: Prisvinnere
-parent: Årets caser
-#parent: 2026
-#grand_parent: Tidligere års caser
+parent: 2026
+grand_parent: Tidligere års caser
 date: 2025-06-26
 author: Geir Aalberg
 ---

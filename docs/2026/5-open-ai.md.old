@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Case 5. Åpent case - bruk av KI
-parent: Årets caser
-#grand_parent: Tidligere års caser
+parent: 2026
+grand_parent: Tidligere års caser
 date: 2026-01-30
 author: Geir Aalberg
 ---
@@ -72,4 +72,3 @@ Eventuelt kan dere også gjerne skrive deres egen MCP server hvis dere har lyst.
 - [Eksempel på hvordan bygge klient i Kotlin](https://modelcontextprotocol.io/docs/develop/build-client) - (forutsetter Claude)
 - [Connect to remote MCP Servers](https://modelcontextprotocol.io/docs/develop/connect-remote-servers)
 - [Add an MCP server in Android Studio](https://developer.android.com/studio/gemini/add-mcp-server)
-
